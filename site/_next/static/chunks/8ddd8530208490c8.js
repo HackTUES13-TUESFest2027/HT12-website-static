@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,772480,t=>{"use strict";var e=t.i(122436);let a=[["path",{d:"M6 5h12",key:"fvfigv"}],["path",{d:"M4 12h10",key:"oujl3d"}],["path",{d:"M12 19h8",key:"baeox8"}]],o=(0,e.default)("chart-no-axes-gantt",a);t.s(["__iconNode",()=>a,"default",()=>o])}]);
